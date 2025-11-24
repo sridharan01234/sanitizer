@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "counts": {
+    "emails": 1,
+    "ips": 1,
+    "paths": 1,
+    "uuids": 0,
+    "secrets": 2,
+    "auth_headers": 1,
+    "urls_query": 1,
+    "json_values": 0
+  },
+  "examples": {
+    "emails": [
+      { "redacted": "<redacted:email>" }
+    ],
+    "ips": [
+      { "redacted": "<redacted:ip>" }
+    ]
+  }
+}
